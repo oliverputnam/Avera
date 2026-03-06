@@ -1,0 +1,20 @@
+{
+  "name": "avera",
+  "version": "1.0.0",
+  "description": "Avera is a local-first Australian accounting app built as a static web application with GST, BAS, branded invoices, and local invoice export/send workflows.",
+  "main": "app.js",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  },
+  "dependencies": {
+    "jspdf": "^4.2.0",
+    "jspdf-autotable": "^5.0.7"
+  }
+}
